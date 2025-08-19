@@ -1,0 +1,305 @@
+header {
+    background-image: url(../../images/hero-bg-abstract.jpg);
+}
+.btn-primary{
+    background-color: #2487ce;
+    color: white;
+}
+
+.dot {
+    color: #124265;
+}
+
+.tick {
+    color: #124265;
+}
+
+.circle {
+    color: #444444;
+}
+
+.col i {
+    color: #124265;
+}
+
+.col h2 {
+    color: #124265;
+}
+
+.col p {
+    color: #444444;
+}
+
+.container h2 {
+    color: #124265;
+}
+
+ul {
+    list-style: none;
+}
+
+li i {
+    color: #124265;
+}
+
+.t {
+    color: white;
+    background-color: #124265;
+}
+
+.t i {
+    color: white;
+}
+
+#stats {
+    background-color: #f6fafd;
+}
+
+.box h4 {
+    color: #2487ce;
+}
+
+.image {
+    max-width: 100%;
+    height: auto;
+
+}
+
+.pink {
+    color: #124265;
+}
+
+li i {
+    color: #2487ce;
+}
+
+
+
+.image-1 {
+    max-width: 90%;
+    height: auto;
+}
+.col .image-1{
+     filter: grayscale(100);
+     opacity: 0.5;
+}
+
+.child img {
+    width: 20%;
+    border-radius: 100%;
+}
+
+#service {
+    background-color: #f6fafd;
+}
+
+#call {
+    background-color: #2487ce;
+    color: white;
+}
+
+.btn-secondary {
+    background-color: #2487ce;
+
+}
+
+.app-box img {
+    width: 300px;
+}
+
+.app-box-hover {
+    background-color: #f4f4f4;
+    opacity: 0;
+    transition: 0.5s ease-in-out;
+    width: 300px;
+    height: 60px;
+}
+
+.app-box:hover .app-box-hover {
+    opacity: 1;
+    transform: translateY(-15px);
+}
+
+
+
+.img-hover-group {
+    position: relative;
+    overflow: hidden;
+}
+
+.img-hover-icons {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0;
+    transition: opacity 0.3s;
+    z-index: 2;
+
+}
+
+.img-hover-group:hover .img-hover-icons {
+    opacity: 1;
+
+}
+
+.card1 {
+    color: white;
+    background-color: #2487ce;
+}
+
+.mycontainer {
+    width: 1346px;
+
+}
+
+
+.footer-heading {
+    color: #124265;
+    margin-bottom: 10px;
+}
+
+.footer p {
+    margin-bottom: 10px;
+}
+
+.footer strong {
+    font-weight: bolder;
+    font-size: 18px;
+}
+
+.footer-link i {
+    color: white;
+    background-color: #2487ce;
+}
+
+.footer-link {
+    margin-bottom: 30px;
+}
+
+.footer .footer-link ul li {
+    display: flex;
+    align-items: center;
+}
+
+.footer-link ul a {
+    padding: 10px 7px;
+}
+
+.our-services ul li {
+    display: flex;
+    align-items: center;
+}
+
+.our-services ul a {
+    padding: 10px 7px;
+}
+
+.our-services i {
+    color: var(--greencolor);
+}
+
+
+
+.footer {
+    background-color: #f6f9fe;
+    padding: 40px 20px 20px;
+    border-top: 1px solid #eee;
+    color: var(--headingColor);
+    border: 1px solid #e9eefa;
+}
+
+
+
+.footer2 {
+    flex: 1;
+    min-width: 220px;
+    margin: 20px 10px;
+}
+
+.footer2 h4 {
+    font-size: 18px;
+
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.footer2 p {
+    color: var(--headingColor);
+
+
+}
+
+.footer2 ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+
+
+
+}
+
+.footer2 ul li {
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+}
+
+.footer2 ul li i {
+    margin-right: 8px;
+    color: var(--greenColor);
+    font-size: 16px;
+}
+
+.footer2 ul li a {
+    text-decoration: none;
+    color: var(--headingColor);
+    transition: 0.3s;
+}
+
+.footer2 ul li a:hover {
+    color: var(--greenColor);
+}
+
+.social-links a {
+    display: inline-block;
+    height: 36px;
+    width: 36px;
+    background-color: #fff;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 36px;
+    margin-right: 10px;
+    color: var(--headingColor);
+    border: 1px solid #ccc;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background-color: var(--greenColor);
+    color: white;
+    border-color: var(--greenColor);
+}
+
+.footer-bottom {
+    padding: 32px;
+    border-top: 1px solid #eee;
+    color: white;
+
+}
+.call{
+    color: white;
+    border: 1px solid white;
+}
+
+.blue {
+background-color: #2487ce;
+color: white;
+}
+
+.footer-bottom {
+    background-color: var(--blueColor);
+}
